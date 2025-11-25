@@ -1,0 +1,76 @@
+Nessus Essentials – Basic Network Scan Report
+Overview
+
+This document provides a summary of the vulnerability assessment performed using Tenable Nessus Essentials.
+The scan was executed using the Basic Network Scan policy to identify open ports, services, and potential security issues on the target host.
+
+🔎 Scan Details
+Field	Value
+Scan Name	My Basic Network Scan
+Scan Type	Basic Network Scan
+Scanner	Local Scanner
+Status	Running (at the time of screenshot)
+Severity Base	CVSS v3.0
+Start Time	3:54 AM
+Targets Scanned	1 Host
+🖥 Host Information
+Host	Auth	Vulnerabilities
+192.168.1.7	N/A	56 Findings
+
+Authentication was not used, meaning only external network-level checks were performed.
+
+📊 Vulnerability Summary
+
+According to the Nessus dashboard:
+
+Critical: 0
+
+High: 0
+
+Medium: 0
+
+Low: Some
+
+Informational: Majority
+
+Most findings are Low or Informational, which usually contain:
+
+Service banners
+
+Open ports
+
+System information disclosures
+
+Configuration suggestions
+
+Network service enumeration data
+
+There are no immediate high-risk vulnerabilities detected on the scanned host.
+
+
+Key Findings Overview
+Typical results for such a scan may include:
+
+Open ports detected
+
+Service version information
+
+SSL/TLS configuration info (if applicable)
+
+OS detection results
+
+Network protocol responses
+
+Outdated but non-exploitable services
+
+✔ Recommended Next Steps
+
+Review individual findings under the “Vulnerabilities” tab in Nessus.
+
+Check open ports and disable any unnecessary services.
+
+Run an authenticated scan to get deeper OS-level issues.
+
+Apply updates for any services flagged as outdated.
+
+Document the safe ports and harden unused services.
